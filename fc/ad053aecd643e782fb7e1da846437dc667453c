@@ -1,0 +1,24 @@
+src/main/java/com/heima/HelloWorld2.java
+  s_66cac173a6e385::t_fbcc778d5b457c 4-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.6",
+  "base_commit_sha": "fcad053aecd643e782fb7e1da846437dc667453c",
+  "prompts": {},
+  "humans": {
+    "h_7549b7dc6a6921": {
+      "author": "tiger <1360055716@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_66cac173a6e385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e1c23-1be7-7c23-a294-a88fe2f71afc",
+        "model": "gpt-5.5"
+      },
+      "human_author": "tiger <1360055716@qq.com>"
+    }
+  }
+}
