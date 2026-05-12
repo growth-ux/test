@@ -1,0 +1,25 @@
+src/main/java/com/heima/HelloWorld.java
+  s_66cac173a6e385::t_d201ad9448c553 1-4,6-7
+  h_7549b7dc6a6921 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.6",
+  "base_commit_sha": "07e1e8312f974f9509fc83b5013e53f0323bb443",
+  "prompts": {},
+  "humans": {
+    "h_7549b7dc6a6921": {
+      "author": "tiger <1360055716@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_66cac173a6e385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e1c23-1be7-7c23-a294-a88fe2f71afc",
+        "model": "gpt-5.5"
+      },
+      "human_author": "tiger <1360055716@qq.com>"
+    }
+  }
+}
